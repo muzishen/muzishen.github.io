@@ -23,9 +23,6 @@ main:
     url: /activities/  
 
 
-  - title: "Collaborators"
-    url: /collaborators/  
-
   - title: "Codes"
     url: /codes/  
 
