@@ -112,6 +112,18 @@ I am a Research Fellow at the <a href="https://www.nextcenter.org/" target="_bla
 
 # 📝 Selected Publications
 
+## Under Review
+
+<div class="pub-row">
+  <div class="pub-left"><div class="thumb"><img src="{{ '/images/paper-images/ledger.webp' | relative_url }}" alt="LEDGER method for measuring and closing the retrievability gap"></div></div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>Close the Loop on the Retrievability Gap</strong><br>
+    G. Dong, W. Li, Z. Tian, J. Zhang, H. Wang, J. Xu, M. Liu, P. Wang, <strong>F. Shen</strong><sup title="Corresponding author">✉</sup>, T.-S. Chua<br>
+    Under Review.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2611.28146" %}
+  </div>
+</div>
+
 <div class="pub-row">
   <div class="pub-left"><div class="thumb"><img src="{{ '/images/paper-images/pram.webp' | relative_url }}" alt="PRAM method overview"></div></div>
   <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
@@ -163,20 +175,6 @@ I am a Research Fellow at the <a href="https://www.nextcenter.org/" target="_bla
 </div>
 
 <div class="pub-row">
-  <div class="pub-left">
-    <div class="thumb">
-      <img src="{{ '/images/paper-images/safetybench.png' | relative_url }}" alt="lingua-safetybench">
-    </div>
-  </div>
-  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
-    <strong>Lingua-SafetyBench: A Benchmark for Safety Evaluation of Multilingual Vision-Language Models</strong><br>
-    E. Shi, P. Shao, Y. Zhang, C. Cui, J. Lyu, X. Xie, X. Xia, <strong>F. Shen</strong><sup>✉</sup>, T.-S. Chua<br>
-    IEEE Transactions on Information Forensics and Security (<strong>IEEE TIFS</strong>), 2026.<br>
-    {% include publication-links.html pdf="https://arxiv.org/pdf/2601.22737" code="https://github.com/zsxr15/Lingua-SafetyBench" %}
-  </div>
-</div>
-
-<div class="pub-row">
   <div class="pub-left"><div class="thumb"><img src="{{ '/assets/images/research/evidence/circe-1.webp' | relative_url }}" alt="Circe: Training-Free LLM Self-Evaluation via Component Interaction Consistency"></div></div>
   <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
     <strong>Circe: Training-Free LLM Self-Evaluation via Component Interaction Consistency</strong><br>
@@ -185,17 +183,6 @@ I am a Research Fellow at the <a href="https://www.nextcenter.org/" target="_bla
     {% include publication-links.html pdf="https://arxiv.org/pdf/2611.07948" code="https://github.com/msy0513/Circe-main" %}
   </div>
 </div>
-
-<div class="pub-row">
-  <div class="pub-left"><div class="thumb"><img src="{{ '/assets/images/research/evidence/tracerouter-plus-plus-1.webp' | relative_url }}" alt="TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport"></div></div>
-  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
-    <strong>TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport</strong><br>
-    C. Shi<sup>†</sup>, S. Li<sup>†</sup>, W. Wu, H. Chen, <strong>F. Shen</strong><sup>✉</sup>, L. Zhuo, Z. Wang, T.-S. Chua<br>
-    IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>IEEE TPAMI</strong>), 2026.<br>
-    {% include publication-links.html pdf="https://arxiv.org/pdf/2611.04878" %}
-  </div>
-</div>
-
 
 <div class="pub-row">
   <div class="pub-left">
@@ -334,35 +321,6 @@ I am a Research Fellow at the <a href="https://www.nextcenter.org/" target="_bla
 <div class="pub-row">
   <div class="pub-left">
     <div class="thumb">
-      <img src="{{ '/images/paper-images/sketchdiff.png' | relative_url }}" alt="sketchdiff">
-    </div>
-  </div>
-  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
-    <strong>SketchDiff: Progressive Diffusion for Photorealistic Portrait Generation From Rough Sketches</strong><br>
-    C. Yang, D. Zhang, L. Xing, Q. Song, C. Wang, <strong>F. Shen</strong><sup>✉</sup><br>
-    IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2026.<br>
-    {% include publication-links.html pdf="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11711316" %}
-  </div>
-</div>
-
-<div class="pub-row">
-  <div class="pub-left">
-    <div class="thumb">
-      <img src="{{ '/images/paper-images/safety-pathway.png' | relative_url }}" alt="who-bridges-safety">
-    </div>
-  </div>
-  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
-    <strong>Who Bridges Safety? Identifying and Targeting Cross-Lingual Shared Safety Pathways</strong><br>
-    S. Miao, W. Qiu, P. Shao, C. Xiao, <strong>F. Shen</strong><sup>✉</sup>, Z. Zheng, T.-S. Chua<br>
-    Under Review.<br>
-    {% include publication-links.html pdf="https://arxiv.org/pdf/2608.09095" code="https://github.com/msy0513/shared-safety-pathways" %}
-  </div>
-</div>
-
-
-<div class="pub-row">
-  <div class="pub-left">
-    <div class="thumb">
       <img src="{{ '/images/paper-images/unidetect.png' | relative_url }}" alt="unidetect">
     </div>
   </div>
@@ -388,37 +346,6 @@ I am a Research Fellow at the <a href="https://www.nextcenter.org/" target="_bla
     {% include publication-links.html pdf="https://arxiv.org/pdf/2608.01414" %}
   </div>
 </div>
-
-
-<div class="pub-row">
-  <div class="pub-left">
-    <div class="thumb">
-      <img src="{{ '/images/paper-images/one-all.png' | relative_url }}" alt="one-anchor-for-all">
-    </div>
-  </div>
-  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
-    <strong>One Anchor for All: Unified Multilingual and Multimodal Safety Alignment for LVLMs</strong><br>
-    E. Shi, <strong>F. Shen</strong><sup>†</sup>, C. Shi, L. Zhu, S. Miao, J. Tang, T.-S. Chua<br>
-    Under Review.<br>
-    {% include publication-links.html pdf="https://arxiv.org/pdf/2607.27917" %}
-  </div>
-</div>
-
-
-<div class="pub-row">
-  <div class="pub-left">
-    <div class="thumb">
-      <img src="{{ '/images/paper-images/SafeNexus.png' | relative_url }}" alt="safenexus">
-    </div>
-  </div>
-  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
-    <strong>SafeNexus: Discovering and Steering Modality-Universal Safety Neurons in MLLMs</strong><br>
-    J. Yu, <strong>F. Shen</strong><sup>†</sup>, C. Wang, J. Wang, L. J. Du, J. Tang, T.-S. Chua<br>
-    Under Review.<br>
-    {% include publication-links.html pdf="https://arxiv.org/pdf/2607.28969" %}
-  </div>
-</div>
-
 
 
 <div class="pub-row">
@@ -451,6 +378,148 @@ I am a Research Fellow at the <a href="https://www.nextcenter.org/" target="_bla
   </div>
 </div>
 
+
+<div class="pub-row">
+  <div class="pub-left">
+    <div class="thumb">
+      <img src="{{ '/images/paper-images/imagagent.png' | relative_url }}" alt="imagagent">
+    </div>
+  </div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>IMAGAgent: Orchestrating Multi-Turn Image Editing via Constraint-Aware Planning and Reflection</strong><br>
+    <strong>F. Shen</strong>, C. Xie, L. Wang, Z. Zhang, X. Jiang, X. Du, J. Tang<br>
+    Under Review.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2603.29602" code="https://github.com/hackermmzz/IMAGAgent" %}
+  </div>
+</div>
+
+
+<div class="pub-row">
+  <div class="pub-left">
+    <div class="thumb">
+      <img src="{{ '/images/paper-images/imagedit.png' | relative_url }}" alt="imagedit">
+    </div>
+  </div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>IMAGEdit: Let Any Subject Transform</strong><br>
+   <strong>F. Shen</strong>, W. Xu, R. Yan, D. Zhang, X. Shu, J. Tang<br>
+    Under Review.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2510.01186v1" code="https://github.com/XWH-A/ASTRA" %}
+  </div>
+</div>
+
+
+
+<div class="pub-row">
+  <div class="pub-left">
+    <div class="thumb">
+      <img src="{{ '/images/paper-images/imagharmony.png' | relative_url }}" alt="imagharmony">
+    </div>
+  </div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>IMAGHarmony: Controllable image editing with consistent object quantity and layout</strong><br>
+    <strong>F. Shen</strong>, X. Du, Y. Gao, J. Yu, Y. Cao, X. Lei, J. Tang<br>
+    Under Review.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2506.01949" code="https://github.com/muzishen/IMAGHarmony" %}
+  </div>
+</div>
+
+## Accepted and Published
+
+<div class="pub-row">
+  <div class="pub-left"><div class="thumb"><img src="{{ '/assets/images/research/evidence/safety-kernel-1.webp' | relative_url }}" alt="Safety Kernel discovery and masked adaptation framework"></div></div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>Safety Kernel: Mechanistic Alignment for Cross-Lingual Defense in LLMs</strong><br>
+    C. Xie, <strong>F. Shen</strong><sup title="Corresponding author">✉</sup>, S. Miao, Y. Feng, J. Yu, P. Shao, Y. Tian, X. Du<br>
+    AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2610.24614" %}
+  </div>
+</div>
+
+<div class="pub-row">
+  <div class="pub-left">
+    <div class="thumb">
+      <img src="{{ '/images/paper-images/safety-pathway.png' | relative_url }}" alt="who-bridges-safety">
+    </div>
+  </div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>Who Bridges Safety? Identifying and Targeting Cross-Lingual Shared Safety Pathways</strong><br>
+    S. Miao, W. Qiu, P. Shao, C. Xiao, <strong>F. Shen</strong><sup>✉</sup>, Z. Zheng, T.-S. Chua<br>
+    AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2608.09095" code="https://github.com/msy0513/shared-safety-pathways" %}
+  </div>
+</div>
+
+
+<div class="pub-row">
+  <div class="pub-left">
+    <div class="thumb">
+      <img src="{{ '/images/paper-images/one-all.png' | relative_url }}" alt="one-anchor-for-all">
+    </div>
+  </div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>One Anchor for All: Unified Multilingual and Multimodal Safety Alignment for LVLMs</strong><br>
+    E. Shi, <strong>F. Shen</strong><sup>†</sup>, C. Shi, L. Zhu, S. Miao, J. Tang, T.-S. Chua<br>
+    AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2607.27917" %}
+  </div>
+</div>
+
+
+<div class="pub-row">
+  <div class="pub-left">
+    <div class="thumb">
+      <img src="{{ '/images/paper-images/SafeNexus.png' | relative_url }}" alt="safenexus">
+    </div>
+  </div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>SafeNexus: Discovering and Steering Modality-Universal Safety Neurons in MLLMs</strong><br>
+    J. Yu, <strong>F. Shen</strong><sup>†</sup>, C. Wang, J. Wang, L. J. Du, J. Tang, T.-S. Chua<br>
+    AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2607.28969" %}
+  </div>
+</div>
+
+
+
+<div class="pub-row">
+  <div class="pub-left">
+    <div class="thumb">
+      <img src="{{ '/images/paper-images/safetybench.png' | relative_url }}" alt="lingua-safetybench">
+    </div>
+  </div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>Lingua-SafetyBench: A Benchmark for Safety Evaluation of Multilingual Vision-Language Models</strong><br>
+    E. Shi, P. Shao, Y. Zhang, C. Cui, J. Lyu, X. Xie, X. Xia, <strong>F. Shen</strong><sup>✉</sup>, T.-S. Chua<br>
+    IEEE Transactions on Information Forensics and Security (<strong>IEEE TIFS</strong>), 2026.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2601.22737" code="https://github.com/zsxr15/Lingua-SafetyBench" %}
+  </div>
+</div>
+
+<div class="pub-row">
+  <div class="pub-left"><div class="thumb"><img src="{{ '/assets/images/research/evidence/tracerouter-plus-plus-1.webp' | relative_url }}" alt="TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport"></div></div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport</strong><br>
+    C. Shi<sup>†</sup>, S. Li<sup>†</sup>, W. Wu, H. Chen, <strong>F. Shen</strong><sup>✉</sup>, L. Zhuo, Z. Wang, T.-S. Chua<br>
+    IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>IEEE TPAMI</strong>), 2026.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2611.04878" %}
+  </div>
+</div>
+
+
+<div class="pub-row">
+  <div class="pub-left">
+    <div class="thumb">
+      <img src="{{ '/images/paper-images/sketchdiff.png' | relative_url }}" alt="sketchdiff">
+    </div>
+  </div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>SketchDiff: Progressive Diffusion for Photorealistic Portrait Generation From Rough Sketches</strong><br>
+    C. Yang, D. Zhang, L. Xing, Q. Song, C. Wang, <strong>F. Shen</strong><sup>✉</sup><br>
+    IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2026.<br>
+    {% include publication-links.html pdf="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11711316" %}
+  </div>
+</div>
 
 <div class="pub-row">
   <div class="pub-left">
@@ -635,54 +704,6 @@ I am a Research Fellow at the <a href="https://www.nextcenter.org/" target="_bla
     {% include publication-links.html pdf="https://arxiv.org/pdf/2511.17282" code="https://github.com/LucasShi1101/Where_Culture_Fade" repo_only=true %}
   </div>
 </div>
-
-
-<div class="pub-row">
-  <div class="pub-left">
-    <div class="thumb">
-      <img src="{{ '/images/paper-images/imagagent.png' | relative_url }}" alt="imagagent">
-    </div>
-  </div>
-  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
-    <strong>IMAGAgent: Orchestrating Multi-Turn Image Editing via Constraint-Aware Planning and Reflection</strong><br>
-    <strong>F. Shen</strong>, C. Xie, L. Wang, Z. Zhang, X. Jiang, X. Du, J. Tang<br>
-    Under Review.<br>
-    {% include publication-links.html pdf="https://arxiv.org/pdf/2603.29602" code="https://github.com/hackermmzz/IMAGAgent" %}
-  </div>
-</div>
-
-
-<div class="pub-row">
-  <div class="pub-left">
-    <div class="thumb">
-      <img src="{{ '/images/paper-images/imagedit.png' | relative_url }}" alt="imagedit">
-    </div>
-  </div>
-  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
-    <strong>IMAGEdit: Let Any Subject Transform</strong><br>
-   <strong>F. Shen</strong>, W. Xu, R. Yan, D. Zhang, X. Shu, J. Tang<br>
-    Under Review.<br>
-    {% include publication-links.html pdf="https://arxiv.org/pdf/2510.01186v1" code="https://github.com/XWH-A/ASTRA" %}
-  </div>
-</div>
-
-
-
-<div class="pub-row">
-  <div class="pub-left">
-    <div class="thumb">
-      <img src="{{ '/images/paper-images/imagharmony.png' | relative_url }}" alt="imagharmony">
-    </div>
-  </div>
-  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
-    <strong>IMAGHarmony: Controllable image editing with consistent object quantity and layout</strong><br>
-    <strong>F. Shen</strong>, X. Du, Y. Gao, J. Yu, Y. Cao, X. Lei, J. Tang<br>
-    Under Review.<br>
-    {% include publication-links.html pdf="https://arxiv.org/pdf/2506.01949" code="https://github.com/muzishen/IMAGHarmony" %}
-  </div>
-</div>
-
-
 
 
 <div class="pub-row">
