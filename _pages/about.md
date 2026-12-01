@@ -112,8 +112,6 @@ I am a Research Fellow at the <a href="https://www.nextcenter.org/" target="_bla
 
 # 📝 Selected Publications
 
-## Under Review
-
 <div class="pub-row">
   <div class="pub-left"><div class="thumb"><img src="{{ '/images/paper-images/ledger.webp' | relative_url }}" alt="LEDGER method for measuring and closing the retrievability gap"></div></div>
   <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
@@ -423,8 +421,6 @@ I am a Research Fellow at the <a href="https://www.nextcenter.org/" target="_bla
     {% include publication-links.html pdf="https://arxiv.org/pdf/2506.01949" code="https://github.com/muzishen/IMAGHarmony" %}
   </div>
 </div>
-
-## Accepted and Published
 
 <div class="pub-row">
   <div class="pub-left"><div class="thumb"><img src="{{ '/assets/images/research/evidence/safety-kernel-1.webp' | relative_url }}" alt="Safety Kernel discovery and masked adaptation framework"></div></div>
