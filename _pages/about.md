@@ -114,6 +114,26 @@ I am a Research Fellow at the <a href="https://www.nextcenter.org/" target="_bla
 # 📝 Selected Publications
 
 <div class="pub-row">
+  <div class="pub-left"><div class="thumb"><img src="{{ '/images/paper-images/latent-knowledge-survey.webp' | relative_url }}" alt="Overview of latent knowledge discovery, elicitation, transfer and evaluation"></div></div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>Understanding and Harnessing Latent Knowledge in Large Foundation Models</strong><br>
+    <strong>F. Shen</strong><sup title="Equal contribution and corresponding author">*✉</sup>, L. Xu<sup>*</sup>, C. Shi<sup>*</sup>, C. Cui<sup>*</sup>, Y. Xiang, Y. Feng, S. Miao, J. Yu, X. Liu, J. Bi, P. Shao, Y. Sun, X. Xia, T.-S. Chua<br>
+    Under Review.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2612.17246" code="https://github.com/muzishen/Awesome-Latent-Knowledge" repo_only=true %}
+  </div>
+</div>
+
+<div class="pub-row">
+  <div class="pub-left"><div class="thumb"><img src="{{ '/images/paper-images/diffneuron.webp' | relative_url }}" alt="DiffNeuron selection and sparse readout for change and anomaly detection"></div></div>
+  <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
+    <strong>DiffNeuron: Decoding Latent Differential Knowledge in Vision Foundation Models</strong><br>
+    H. Gao, C. Shi, H. Chen, K. Hu, <strong>F. Shen</strong><sup title="Corresponding author">✉</sup>, Z. Wang, T.-S. Chua<br>
+    Under Review.<br>
+    {% include publication-links.html pdf="https://arxiv.org/pdf/2612.14741" code="https://github.com/hongyi-lab/DiffNeuron" %}
+  </div>
+</div>
+
+<div class="pub-row">
   <div class="pub-left"><div class="thumb"><img src="{{ '/images/paper-images/ledger.webp' | relative_url }}" alt="LEDGER method for measuring and closing the retrievability gap"></div></div>
   <div class="pub-right" style="font-size:.9rem; line-height:1.6;">
     <strong>Close the Loop on the Retrievability Gap</strong><br>
